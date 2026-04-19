@@ -1,0 +1,11 @@
+{
+  "ci": {
+    "collection": [
+      {
+        "url": "http://localhost:8080/",
+        "codePath": "./",
+        "configPath": "./lighthouserc-config.json"
+      }
+    ]
+  }
+}
